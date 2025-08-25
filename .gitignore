@@ -1,0 +1,11 @@
+# Ignore binary files
+*.pdf
+
+# Ignore directories that contains binary files
+bin/
+obj/
+
+# Ignore directories from other projects
+arena/
+raylib/
+stb/
